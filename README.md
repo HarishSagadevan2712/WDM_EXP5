@@ -1,8 +1,8 @@
 ## EX5 Information Retrieval Using Boolean Model in Python
 
-### NAME: NIKSHITHA G
-### REG N0: 212223110031
-### DATE: 24.11.26 
+### NAME: HARISH S
+### REG N0: 212224110022
+
 
 ### AIM: 
 To implement Information Retrieval Using Boolean Model in Python.
